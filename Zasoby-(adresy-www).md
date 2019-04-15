@@ -12,6 +12,12 @@ Typy użytkowników:
 Wszyscy użytkownicy aplikacji:
 [https://ewidencja.vipserv.org/backend/public/api/users](https://ewidencja.vipserv.org/backend/public/api/users)
 
+Wszyscy pracodawcy:
+[https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
+
+Pracownicy konkretnego pracodawcy:
+[https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers)
+
 Wszyscy pracownicy (użytkownicy, których typem jest pracownik):
 [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 
