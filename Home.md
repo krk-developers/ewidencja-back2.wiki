@@ -15,5 +15,5 @@ Wszyscy użytkownicy aplikacji:
 Wszyscy pracownicy (użytkownicy, których typem jest pracownik):
 [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 
-Wydarzenia dla konkretnego pracownika.
+Wydarzenia dla konkretnego pracownika:
 [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
