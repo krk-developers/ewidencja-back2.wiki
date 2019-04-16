@@ -16,6 +16,12 @@
 
 ### Wszyscy pracownicy:
 [get] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
+***
+### Dni ustawowo wolne od pracy:
+[get] [https://ewidencja.vipserv.org/backend/public/api/public_holidays](https://ewidencja.vipserv.org/backend/public/api/public_holidays)
+
+### Najbliższy dzień ustawowo wolny od pracy:
+[get] [https://ewidencja.vipserv.org/backend/public/api/nearest_public_holidays](https://ewidencja.vipserv.org/backend/public/api/nearest_public_holidays)
 
 ### Wszystkie wydarzenia:
 [get] [https://ewidencja.vipserv.org/backend/public/api/events](https://ewidencja.vipserv.org/backend/public/api/events)
