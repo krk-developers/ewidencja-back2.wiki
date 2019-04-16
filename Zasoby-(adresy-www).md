@@ -1,25 +1,30 @@
-# Dostępne zasoby.
+# Dostępne zasoby
 
-Wszystkie wydarzenia:
-[https://ewidencja.vipserv.org/backend/public/api/events](https://ewidencja.vipserv.org/backend/public/api/events)
-
-Typy wydarzeń:
+### Typy wydarzeń:
 [https://ewidencja.vipserv.org/backend/public/api/legends](https://ewidencja.vipserv.org/backend/public/api/legends)
 
-Typy użytkowników:
+### Typy użytkowników:
 [https://ewidencja.vipserv.org/backend/public/api/user_types](https://ewidencja.vipserv.org/backend/public/api/user_types)
 
-Wszyscy użytkownicy aplikacji:
+***
+
+### Wszyscy użytkownicy aplikacji:
 [https://ewidencja.vipserv.org/backend/public/api/users](https://ewidencja.vipserv.org/backend/public/api/users)
 
-Wszyscy pracodawcy:
+### Wszyscy pracodawcy:
 [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
 
-Pracownicy konkretnego pracodawcy:
-[https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
-
-Wszyscy pracownicy (użytkownicy, których typem jest pracownik):
+### Wszyscy pracownicy:
 [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 
-Wydarzenia dla konkretnego pracownika:
+### Wszystkie wydarzenia:
+[https://ewidencja.vipserv.org/backend/public/api/events](https://ewidencja.vipserv.org/backend/public/api/events)
+
+### Wydarzenia dla konkretnego pracownika:
 [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
+***
+### Pracownicy konkretnego pracodawcy:
+[https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
+
+### Wydarzenia konkretnego pracodawcy i pracownika:
+[https://ewidencja.vipserv.org/backend/public/api/employers/{employer}/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/employers/1/workers/2)
