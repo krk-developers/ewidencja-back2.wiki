@@ -9,7 +9,6 @@ Publiczna rejestracja umożliwia założenie konta pracodawcy i pracownika.
 Każdy użytkownik posiada określone uprawnienia. Super Administrator może dodawać, edytować i usuwać wszystkie dane. Może, na przykład, dodawać administratorów.
 
 Administratorzy to pracownicy kadr. Będą używać programu w ten sposób, w jaki dotychczas korzystali z Excel.
-
 Mogą dodawać, edytować i usuwać pracowników. Mogą przeprowadzać operacje na kalendarzu.
 
 Pracownicy to osoby zatrudnione, którym wylicza się ewidencje. Mogą edytować tylko swoje dane.
