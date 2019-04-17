@@ -1,14 +1,16 @@
 # Dostępne zasoby
 
-##### Typy wydarzeń:
+##### Wszystkie typy wydarzeń:
 [get] [https://ewidencja.vipserv.org/backend/public/api/legends](https://ewidencja.vipserv.org/backend/public/api/legends)
 
+##### Dodawanie typu wydarzenia
 [post] [https://ewidencja.vipserv.org/backend/public/api/legends](https://ewidencja.vipserv.org/backend/public/api/legends)
 ###### Oczekiwane dane: name, display_name, description, working_day.
 
+##### Usuwanie typu wydarzenia
 [delete] [https://ewidencja.vipserv.org/backend/public/api/legends{legend}](https://ewidencja.vipserv.org/backend/public/api/legends/1)
 
-##### Typy użytkowników:
+##### Wszystkie typy użytkowników:
 [get] [https://ewidencja.vipserv.org/backend/public/api/user_types](https://ewidencja.vipserv.org/backend/public/api/user_types)
 
 ***
