@@ -7,5 +7,5 @@ Po zalogowaniu się, użytkownik zostaje przekierowany na podstronę home, gdzie
 Nazwa nagłówka: API-Token.
 
 Aplikacja korzystająca z zasobów, musi podać wartość tego tokenu, wysyłając go w nagłówku żądania.
-Może to wyglądać w ten sposób:
+Może to wyglądać w ten sposób -
 Authorization: "Bearer {api-token}"
