@@ -8,6 +8,7 @@ Nazwa nagłówka: API-Token.
 Token zapisywany jest również w ciastku, pod nazwą rectok. (Od record token)
 Czas trwania ciastka wynosi obecnie 60 minut. Jest to wartość do celów testowych.
 Długość ważności ciastka, w działającej aplikacji, prawdopodobnie powinna być dłuższa.
+Ciastko jest zaszyfrowane i podpisane cyfrowo. Manipulowanie nim, w celu przejęcia tokenu jest bezskuteczne.
 
 Aplikacja korzystająca z zasobów, musi podać wartość tego tokenu, wysyłając go w nagłówku żądania.
 Może to wyglądać w ten sposób -
