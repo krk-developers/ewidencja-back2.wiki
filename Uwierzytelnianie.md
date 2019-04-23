@@ -18,4 +18,5 @@ Authorization: "Bearer {api-token}"
 
 ### Proponowany scenariusz uwierzytelnienia:
 * Użytkownik wchodzi na dowolną podstronę aplikacji. Ta sprawdza ważność tokenu zapisanego w ciastkach. W przypadku sukcesu, pobiera oczekiwane przez użytkownika dane.
-* Gdy token wygasł, użytkownik zostaje przekierowany na podstronę logowania. Po zalogowaniu się, przeglądarka zyskuje nagłówki i ciastka, w których jest zapisany token i uprawnienia i wówczas może pobrać oczekiwane dane.
+* Gdy token wygasł, użytkownik zostaje przekierowany na podstronę logowania. Po zalogowaniu się, przeglądarka zyskuje nagłówki i ciastka, w których jest zapisany token i uprawnienia.
+Wówczas może pobrać oczekiwane dane.
