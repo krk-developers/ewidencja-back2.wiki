@@ -6,7 +6,7 @@ Nic nie stoi na przeszkodzie, aby w przyszłości, gdy aplikacja się sprawdzi, 
 Z drugiej strony, program może być rozwijany w PHP.
 
 Uważam, że nie złamałem żadnego z wzorców projektowych, w tym podziału na frontend i backend.
-Wiele frameworków, w tym, Laravel, jako najprostszy sposób na autoryzację, podaje właśnie powyższy.
+Wiele frameworków, w tym, Symfony i Laravel, mające największy udział w rynku, jako najprostszy sposób na autoryzację, podaje właśnie powyższy.
 
 Docelowo, do autoryzacji, chciałbym użyć biblioteki [OAuth 2.0 Server](https://oauth2.thephpleague.com/), która jest zaimplementowana w [Laravel Passport](https://laravel.com/docs/5.8/passport) i korzysta z komponentów Vue.
 Jest to autoryzacja wymagająca większych nakładów czasowych stąd moja decyzja o odroczeniu jej na dalszą perspektywę.
