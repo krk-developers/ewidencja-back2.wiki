@@ -1,4 +1,4 @@
-Opis dotyczy części aplikacji odpowiedzialnej za dane.
+Opis dotyczy części administracyjnej aplikacji &mdash; Ewipanelu.
 
 Każdy korzystający z programu jest określany użytkownikiem.
 
