@@ -27,6 +27,9 @@
 ##### Dodawanie pracownika:
 [post] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 ###### Oczekiwane dane: lastname, pesel, name, email, password, password_confirmation[, created_at, updated_at]
+
+##### Usuwanie pracownika:
+[delete] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
 ***
 ##### Dni ustawowo wolne od pracy:
 [get] [https://ewidencja.vipserv.org/backend/public/api/public_holidays](https://ewidencja.vipserv.org/backend/public/api/public_holidays)
