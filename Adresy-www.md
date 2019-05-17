@@ -28,6 +28,10 @@
 [post] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 ###### Oczekiwane dane: lastname, pesel, name, email, password, password_confirmation[, created_at, updated_at]
 
+##### Edycja pracownika:
+[put] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
+###### Oczekiwane dane: [(name [, lastname, pesel]), id)]
+
 ##### Usuwanie pracownika:
 [delete] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
 ***
