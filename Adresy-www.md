@@ -24,6 +24,18 @@
 ##### Wszyscy pracownicy:
 [get] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 ***
+##### Dodawanie pracodawcy:
+[post] [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
+###### Oczekiwane dane: name, email, company, password, password_confirmation
+
+##### Edycja pracodawcy:
+[put] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
+###### Oczekiwane dane: name, lastname, company
+
+##### Usuwanie pracodawcy:
+[delete] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
+
+***
 ##### Dodawanie pracownika:
 [post] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 ###### Oczekiwane dane: lastname, pesel, name, email, password, password_confirmation[, created_at, updated_at]
