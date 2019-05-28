@@ -28,9 +28,8 @@
 ##### Wszyscy pracodawcy:
 [get] [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
 
-##### Wszyscy pracownicy:
-[get] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 ***
+
 ##### Dodawanie pracodawcy:
 [post] [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
 ###### Oczekiwane dane: name, email, password, password_confirmation[, company, nip, street, zip_code, city, province_id]
@@ -43,6 +42,10 @@
 [delete] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
 
 ***
+
+##### Wszyscy pracownicy:
+[get] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
+
 ##### Dodawanie pracownika:
 [post] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
 ###### Oczekiwane dane: name, email, password, password_confirmation, [lastname, pesel, equivalent, equivalent_amount, effective]
@@ -53,6 +56,11 @@
 
 ##### Usuwanie pracownika:
 [delete] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
+
+##### Dodawanie pracodawcy do pracownika:
+[post] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}/employers](https://ewidencja.vipserv.org/backend/public/api/workers/1/employers)
+###### Oczekiwane dane: employer_id, worker_id, contract_from, contract_to, part_time
+###### contract_from w formacie YYYY-MM-DD, contract_to ustawiony na pusty ciąg oznacza umowę bezterminową, part_time to wartość ze zbioru: 0.25, 0.5, 0.75, 1
 ***
 ##### Dni ustawowo wolne od pracy:
 [get] [https://ewidencja.vipserv.org/backend/public/api/public_holidays](https://ewidencja.vipserv.org/backend/public/api/public_holidays)
