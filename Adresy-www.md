@@ -37,7 +37,7 @@
 
 ##### Edycja pracodawcy:
 [put] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
-###### Oczekiwane dane: name, lastname, company
+###### Oczekiwane dane: name, lastname, company, nip, street, zip_code, city, province_id
 
 ##### Usuwanie pracodawcy:
 [delete] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
