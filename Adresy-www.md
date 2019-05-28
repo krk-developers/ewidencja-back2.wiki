@@ -10,8 +10,15 @@
 ##### Usuwanie typu wydarzenia
 [delete] [https://ewidencja.vipserv.org/backend/public/api/legends{legend}](https://ewidencja.vipserv.org/backend/public/api/legends/1)
 
+***
+
 ##### Wszystkie typy użytkowników:
 [get] [https://ewidencja.vipserv.org/backend/public/api/user_types](https://ewidencja.vipserv.org/backend/public/api/user_types)
+
+***
+
+##### Wszystkie województwa:
+[get] [https://ewidencja.vipserv.org/backend/public/api/provinces](https://ewidencja.vipserv.org/backend/public/api/provinces)
 
 ***
 
