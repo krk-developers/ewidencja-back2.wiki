@@ -25,10 +25,10 @@
 ##### Wszyscy użytkownicy aplikacji:
 [get] [https://ewidencja.vipserv.org/backend/public/api/users](https://ewidencja.vipserv.org/backend/public/api/users)
 
+***
+
 ##### Wszyscy pracodawcy:
 [get] [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
-
-***
 
 ##### Dodawanie pracodawcy:
 [post] [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
@@ -40,6 +40,13 @@
 
 ##### Usuwanie pracodawcy:
 [delete] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
+
+##### Dodawanie pracownika do pracodawcy:
+[post] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}/workers](https://ewidencja.vipserv.org/backend/public/api/employers/1/workers)
+###### Oczekiwane dane: employer_id, worker_id, contract_from, contract_to, part_time
+
+##### Usuwanie pracownika z listy zatrudnionych u pracodawcy:
+[delete] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/employers/1/workers/1)
 
 ***
 
