@@ -33,7 +33,7 @@
 ***
 ##### Dodawanie pracodawcy:
 [post] [https://ewidencja.vipserv.org/backend/public/api/employers](https://ewidencja.vipserv.org/backend/public/api/employers)
-###### Oczekiwane dane: name, email, company, password, password_confirmation
+###### Oczekiwane dane: name, email, password, password_confirmation[, company, nip, street, zip_code, city, province_id]
 
 ##### Edycja pracodawcy:
 [put] [https://ewidencja.vipserv.org/backend/public/api/employers/{employer}](https://ewidencja.vipserv.org/backend/public/api/employers/1)
