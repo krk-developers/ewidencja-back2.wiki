@@ -45,11 +45,11 @@
 ***
 ##### Dodawanie pracownika:
 [post] [https://ewidencja.vipserv.org/backend/public/api/workers](https://ewidencja.vipserv.org/backend/public/api/workers)
-###### Oczekiwane dane: lastname, pesel, name, email, password, password_confirmation[, created_at, updated_at]
+###### Oczekiwane dane: name, email, password, password_confirmation, [lastname, pesel, equivalent, equivalent_amount, effective]
 
 ##### Edycja pracownika:
 [put] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
-###### Oczekiwane dane: [(name [, lastname, pesel]), id)]
+###### Możliwe dane: name, lastname, pesel, equivalent, equivalent_amount, effective
 
 ##### Usuwanie pracownika:
 [delete] [https://ewidencja.vipserv.org/backend/public/api/workers/{worker}](https://ewidencja.vipserv.org/backend/public/api/workers/1)
